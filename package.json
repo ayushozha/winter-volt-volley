@@ -1,0 +1,17 @@
+{
+  "name": "winter-volt-volley",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aim a returning comet with a hinged paddle. Each return must hit a different lantern in the New Year sky.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/volt-volley/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/volt-volley/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py volt-volley"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
